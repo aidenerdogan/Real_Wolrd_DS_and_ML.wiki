@@ -1,0 +1,2 @@
+![Ekran Resmi 2019-04-04 20 37 39](https://user-images.githubusercontent.com/24553152/55576384-e20fdc80-5719-11e9-839f-889711f35c46.png)
+![Ekran Resmi 2019-04-04 20 37 57](https://user-images.githubusercontent.com/24553152/55576385-e20fdc80-5719-11e9-8b4f-8ca81cfafe98.png)
